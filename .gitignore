@@ -1,0 +1,43 @@
+# ---- Big files: never upload these to GitHub ----
+ISOs/*
+!ISOs/README.md
+VMs/*
+!VMs/README.md
+*.iso
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.7z
+*.zip
+*.sav
+*.nvram
+*.vbox
+*.vbox-prev
+*.vmx
+*.vmxf
+*.vmsd
+*.log
+
+# ---- Secrets: passwords, keys, captured hashes ----
+Notes.txt
+*password*
+*passwords*
+*creds*
+*credentials*
+*.kdbx
+*.key
+*.pem
+id_rsa*
+secrets/
+loot/
+*.pcap
+*.pcapng
+
+# ---- Windows / editor clutter ----
+*.lnk
+Thumbs.db
+desktop.ini
+.vscode/
