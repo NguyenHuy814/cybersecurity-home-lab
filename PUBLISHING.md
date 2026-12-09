@@ -6,7 +6,7 @@
 3. On GitHub, click **New repository**. Name it e.g. `cybersecurity-home-lab`, set it **Public**, and do **not** add a README (we already have one).
 4. Open PowerShell and run:
    ```powershell
-   cd C:\Users\Kiwih\Desktop\HomeLab
+   cd $HOME\Desktop\HomeLab   # or wherever your HomeLab folder is
    git config --global user.name "Your Name"
    git config --global user.email "the email on your GitHub account"
    git init -b main
@@ -24,7 +24,7 @@
 3. Add the lesson to the table in the main `README.md` and tick it in `docs/roadmap.md`.
 4. Publish:
    ```powershell
-   cd C:\Users\Kiwih\Desktop\HomeLab
+   cd $HOME\Desktop\HomeLab   # or wherever your HomeLab folder is
    git add .
    git status            # look before you commit
    git commit -m "Lesson NN: short name"

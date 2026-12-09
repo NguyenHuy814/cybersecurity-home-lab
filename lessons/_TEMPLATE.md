@@ -1,4 +1,4 @@
-# Lesson NN: <Title>
+# Lesson NN: Title
 
 **Date:** YYYY-MM-DD  
 **Time spent:** ~X hours  

@@ -7,7 +7,7 @@ See [Lesson 01](../lessons/01-lab-setup/README.md).
 
 One entry per practice session. Write down both sides: what you did as the attacker, and what the defender tools saw (or missed).
 
-## YYYY-MM-DD: <exercise name>
+## YYYY-MM-DD: Exercise name
 - Goal:
 - Attacker steps (tools, commands):
 - Result:
